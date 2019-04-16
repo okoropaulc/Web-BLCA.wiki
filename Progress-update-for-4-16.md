@@ -1,0 +1,1 @@
+Currently the front end and back end work separately the issue comes with orchestrating them with each other and the deployment of the server, I have attempted to follow a tutorial found (here)[https://www.codementor.io/abhishake/minimal-apache-configuration-for-deploying-a-flask-app-ubuntu-18-04-phu50a7ft]. We will co-ordinate with Nick to see about assistance. 
